@@ -1,0 +1,796 @@
+ArunTech_Complete_Application_Latest.zip — complete file inventory
+(auto-generated from the staged export tree; node_modules/.next/.git/logs excluded)
+
+[dir] ./
+      ./.env  (1,401 B)
+      ./.env.example  (1,401 B)
+      ./.gitignore  (22 B)
+      ./Caddyfile  (493 B)
+      ./FILE_INVENTORY.txt  (24,695 B)
+      ./README.md  (7,160 B)
+      ./bun.lock  (222,308 B)
+      ./components.json  (430 B)
+      ./eslint.config.mjs  (1,632 B)
+      ./next-env.d.ts  (251 B)
+      ./next.config.ts  (732 B)
+      ./package-lock.json  (239,702 B)
+      ./package.json  (3,070 B)
+      ./postcss.config.mjs  (81 B)
+      ./tailwind.config.ts  (1,696 B)
+      ./tsconfig.json  (747 B)
+      ./worklog.md  (34,335 B)
+[dir] assets/fonts/
+      assets/fonts/Carlito-Bold.ttf  (682,468 B)
+      assets/fonts/Carlito-BoldItalic.ttf  (808,508 B)
+      assets/fonts/Carlito-Italic.ttf  (615,236 B)
+      assets/fonts/Carlito-Regular.ttf  (628,032 B)
+[dir] db/
+      db/custom.db  (3,915,776 B)
+      db/custom.db.before_reportType.bak  (421,888 B)
+[dir] db/approved-pdfs/
+      db/approved-pdfs/NUM-TEST-PMPT_portrait_2026-11-21T09-02-01-265.pdf  (216,496 B)
+[dir] db/backups/
+      db/backups/custom-pre-employee-cleanup-20261214.db  (3,444,736 B)
+      db/backups/custom-pre-employee-cleanup-20261215.db  (3,477,504 B)
+      db/backups/custom.db.2026-10-27T06-25-15-122Z.bak  (258,048 B)
+      db/backups/custom.db.2026-10-27T06-25-15-122Z.bak.sha256  (555 B)
+      db/backups/custom.db.2026-10-27T07-00-59-767Z.bak  (262,144 B)
+      db/backups/custom.db.2026-10-27T07-00-59-767Z.bak.sha256  (555 B)
+      db/backups/custom.db.before_uiPrefs_suggestionMemory.bak  (3,928,064 B)
+      db/backups/latest.bak  (262,144 B)
+[dir] docs/
+      docs/restore-procedure.md  (3,606 B)
+[dir] examples/websocket/
+      examples/websocket/frontend.tsx  (6,310 B)
+      examples/websocket/server.ts  (3,536 B)
+[dir] mini-services/
+      mini-services/.gitkeep  (0 B)
+[dir] mini-services/pglite-bridge/
+      mini-services/pglite-bridge/index.ts  (13,564 B)
+[dir] prisma/
+      prisma/schema.prisma  (102,892 B)
+      prisma/schema.prisma.sqlite.bak  (16,377 B)
+[dir] prisma/migrations/
+      prisma/migrations/0001_initial_schema.sql  (13,093 B)
+      prisma/migrations/0002_immutable_approved_revisions.sql  (4,405 B)
+      prisma/migrations/0003_report_number_counters.sql  (402 B)
+      prisma/migrations/0004_report_address_and_vessel_rows.sql  (2,280 B)
+      prisma/migrations/0005_provider_management.sql  (2,566 B)
+      prisma/migrations/0006_pipeline_provider.sql  (776 B)
+      prisma/migrations/0007_tank_rla_data.sql  (652 B)
+[dir] public/
+      public/aruntech-logo.png  (4,889 B)
+      public/favicon.ico  (626 B)
+      public/pdf.worker.min.mjs  (1,375,838 B)
+      public/robots.txt  (160 B)
+[dir] public/ect/
+      public/ect/instrument-olympus-ms5800.png  (142,803 B)
+      public/ect/reference-diagram.png  (62,761 B)
+[dir] public/images/
+      public/images/cert-tq.png  (33,104 B)
+      public/images/cert-tuv.png  (43,989 B)
+      public/images/report-card-bg.jpg  (38,946 B)
+      public/images/subtopic-bg.png  (428,769 B)
+[dir] public/images/report-categories/
+      public/images/report-categories/bores.jpg  (98,764 B)
+      public/images/report-categories/ect.jpg  (101,651 B)
+      public/images/report-categories/hardness.jpg  (75,271 B)
+      public/images/report-categories/metro.jpg  (141,781 B)
+      public/images/report-categories/piping.jpg  (157,821 B)
+      public/images/report-categories/rfet.jpg  (123,042 B)
+      public/images/report-categories/rle.jpg  (180,504 B)
+      public/images/report-categories/tank.jpg  (134,887 B)
+      public/images/report-categories/tankrla.jpg  (116,419 B)
+      public/images/report-categories/utgov.jpg  (108,954 B)
+      public/images/report-categories/vbt.jpg  (144,811 B)
+      public/images/report-categories/vessel.jpg  (206,729 B)
+[dir] public/images/vessel-selection/
+      public/images/vessel-selection/horizontal-vessel.png  (259,952 B)
+      public/images/vessel-selection/vertical-vessel.png  (248,987 B)
+[dir] public/rfet/
+      public/rfet/instrument-olympus-ms5800.png  (142,803 B)
+      public/rfet/reference-diagram.png  (174,988 B)
+[dir] scripts/
+      scripts/check_schema_sync.py  (2,431 B)
+      scripts/create-test-tank-rla.ts  (6,999 B)
+      scripts/export-clean-staged-db.ts  (1,245 B)
+      scripts/export-complete-zip-v3.py  (12,324 B)
+      scripts/export-complete-zip.py  (8,924 B)
+      scripts/export-db-report.mjs  (1,248 B)
+      scripts/export-full-app-v2.sh  (8,296 B)
+      scripts/export-full-app.sh  (4,907 B)
+      scripts/migrate-hosescope-to-borescope.js  (7,582 B)
+      scripts/migrate_add_uiPrefs_suggestionMemory.py  (2,729 B)
+      scripts/rfet-e2e-report-id.txt  (26 B)
+      scripts/rfet-e2e-report.pdf  (722,553 B)
+      scripts/rfet-ect-img-e2e-ids.txt  (52 B)
+      scripts/rla-e2e-ids.txt  (52 B)
+      scripts/scrub-db-for-export.ts  (2,863 B)
+      scripts/seed-b3619m.ts  (1,675 B)
+      scripts/tank_create_test.py  (4,938 B)
+      scripts/test-autocalc.js  (3,749 B)
+      scripts/test-db.js  (1,736 B)
+      scripts/test-instrument-images.sh  (8,165 B)
+      scripts/test-recent-reports.mjs  (1,529 B)
+      scripts/test-rfet-certificates.sh  (11,059 B)
+      scripts/test-rfet-ect-images.sh  (8,531 B)
+      scripts/test-rla-e2e.sh  (18,864 B)
+      scripts/test-rla-nozzle-calc.ts  (7,224 B)
+      scripts/test-tank-rla-sections.sh  (13,685 B)
+      scripts/test-tank-rla-shell-pdf.ts  (3,928 B)
+      scripts/test-toc.mjs  (10,115 B)
+      scripts/test-word-toc.mjs  (6,313 B)
+      scripts/verify-autocalc-e2e.sh  (5,025 B)
+      scripts/verify-changes.sh  (4,159 B)
+      scripts/verify-employee-pdf.sh  (4,579 B)
+      scripts/verify-export-zip.mjs  (4,849 B)
+      scripts/verify-login.sh  (2,647 B)
+      scripts/verify-tank-rla.ts  (4,228 B)
+      scripts/verify-ut-thickness-matrix.ts  (3,820 B)
+[dir] src/
+      src/instrumentation.ts  (893 B)
+[dir] src/app/
+      src/app/globals.css  (7,221 B)
+      src/app/layout.tsx  (1,407 B)
+      src/app/page.tsx  (10,023 B)
+[dir] src/app/api/
+      src/app/api/route.ts  (134 B)
+[dir] src/app/api/admin-summary/
+      src/app/api/admin-summary/route.ts  (3,561 B)
+[dir] src/app/api/audit-logs/
+      src/app/api/audit-logs/route.ts  (1,123 B)
+[dir] src/app/api/auth/
+      src/app/api/auth/route.ts  (10,156 B)
+[dir] src/app/api/auth/google/
+      src/app/api/auth/google/route.ts  (2,563 B)
+[dir] src/app/api/auth/google/callback/
+      src/app/api/auth/google/callback/route.ts  (5,756 B)
+[dir] src/app/api/auth/set-password/
+      src/app/api/auth/set-password/route.ts  (3,255 B)
+[dir] src/app/api/borescope/
+      src/app/api/borescope/route.ts  (4,783 B)
+[dir] src/app/api/borescope/[id]/
+      src/app/api/borescope/[id]/route.ts  (5,482 B)
+[dir] src/app/api/borescope/[id]/actions/
+      src/app/api/borescope/[id]/actions/route.ts  (6,956 B)
+[dir] src/app/api/borescope/[id]/pdf/
+      src/app/api/borescope/[id]/pdf/route.ts  (3,396 B)
+[dir] src/app/api/borescope/[id]/photos/
+      src/app/api/borescope/[id]/photos/route.ts  (8,659 B)
+[dir] src/app/api/borescope/[id]/photos/[photoId]/
+      src/app/api/borescope/[id]/photos/[photoId]/route.ts  (3,160 B)
+[dir] src/app/api/borescope/[id]/word/
+      src/app/api/borescope/[id]/word/route.ts  (2,380 B)
+[dir] src/app/api/client-logo/[slug]/
+      src/app/api/client-logo/[slug]/route.ts  (2,599 B)
+[dir] src/app/api/clients/
+      src/app/api/clients/route.ts  (2,953 B)
+[dir] src/app/api/clients/[id]/
+      src/app/api/clients/[id]/route.ts  (2,802 B)
+[dir] src/app/api/clients/[id]/logo/
+      src/app/api/clients/[id]/logo/route.ts  (5,056 B)
+[dir] src/app/api/clients/[id]/logo/raw/
+      src/app/api/clients/[id]/logo/raw/route.ts  (1,268 B)
+[dir] src/app/api/clients/[id]/plants/
+      src/app/api/clients/[id]/plants/route.ts  (996 B)
+[dir] src/app/api/component-types/
+      src/app/api/component-types/route.ts  (1,796 B)
+[dir] src/app/api/component-types/[id]/
+      src/app/api/component-types/[id]/route.ts  (2,800 B)
+[dir] src/app/api/dashboard/
+      src/app/api/dashboard/route.ts  (1,733 B)
+[dir] src/app/api/drawings/
+      src/app/api/drawings/route.ts  (9,242 B)
+[dir] src/app/api/drawings/[id]/
+      src/app/api/drawings/[id]/route.ts  (2,679 B)
+[dir] src/app/api/drawings/[id]/download/
+      src/app/api/drawings/[id]/download/route.ts  (2,387 B)
+[dir] src/app/api/drawings/[id]/preview/
+      src/app/api/drawings/[id]/preview/route.ts  (5,647 B)
+[dir] src/app/api/drawings/[id]/revisions/[rid]/download/
+      src/app/api/drawings/[id]/revisions/[rid]/download/route.ts  (1,938 B)
+[dir] src/app/api/ect/
+      src/app/api/ect/route.ts  (4,487 B)
+[dir] src/app/api/ect/[id]/
+      src/app/api/ect/[id]/route.ts  (5,683 B)
+[dir] src/app/api/ect/[id]/actions/
+      src/app/api/ect/[id]/actions/route.ts  (657 B)
+[dir] src/app/api/ect/[id]/pdf/
+      src/app/api/ect/[id]/pdf/route.ts  (3,910 B)
+[dir] src/app/api/ect/[id]/photos/
+      src/app/api/ect/[id]/photos/route.ts  (10,173 B)
+[dir] src/app/api/ect/[id]/photos/[photoId]/
+      src/app/api/ect/[id]/photos/[photoId]/route.ts  (3,231 B)
+[dir] src/app/api/ect/[id]/word/
+      src/app/api/ect/[id]/word/route.ts  (2,332 B)
+[dir] src/app/api/employee-summary/
+      src/app/api/employee-summary/route.ts  (6,591 B)
+[dir] src/app/api/equipment/
+      src/app/api/equipment/route.ts  (7,654 B)
+[dir] src/app/api/equipment/[id]/
+      src/app/api/equipment/[id]/route.ts  (6,104 B)
+[dir] src/app/api/equipment/[id]/inspections/
+      src/app/api/equipment/[id]/inspections/route.ts  (3,027 B)
+[dir] src/app/api/equipment/catalog/
+      src/app/api/equipment/catalog/route.ts  (366 B)
+[dir] src/app/api/hardness/
+      src/app/api/hardness/route.ts  (4,589 B)
+[dir] src/app/api/hardness/[id]/
+      src/app/api/hardness/[id]/route.ts  (5,665 B)
+[dir] src/app/api/hardness/[id]/actions/
+      src/app/api/hardness/[id]/actions/route.ts  (715 B)
+[dir] src/app/api/hardness/[id]/pdf/
+      src/app/api/hardness/[id]/pdf/route.ts  (3,955 B)
+[dir] src/app/api/hardness/[id]/photos/
+      src/app/api/hardness/[id]/photos/route.ts  (9,805 B)
+[dir] src/app/api/hardness/[id]/photos/[photoId]/
+      src/app/api/hardness/[id]/photos/[photoId]/route.ts  (3,271 B)
+[dir] src/app/api/hardness/[id]/word/
+      src/app/api/hardness/[id]/word/route.ts  (2,372 B)
+[dir] src/app/api/hosescope/
+      src/app/api/hosescope/route.ts  (4,658 B)
+[dir] src/app/api/hosescope/[id]/
+      src/app/api/hosescope/[id]/route.ts  (5,566 B)
+[dir] src/app/api/hosescope/[id]/actions/
+      src/app/api/hosescope/[id]/actions/route.ts  (701 B)
+[dir] src/app/api/hosescope/[id]/pdf/
+      src/app/api/hosescope/[id]/pdf/route.ts  (3,613 B)
+[dir] src/app/api/hosescope/[id]/photos/
+      src/app/api/hosescope/[id]/photos/route.ts  (9,009 B)
+[dir] src/app/api/hosescope/[id]/photos/[photoId]/
+      src/app/api/hosescope/[id]/photos/[photoId]/route.ts  (3,280 B)
+[dir] src/app/api/import-export/commit/
+      src/app/api/import-export/commit/route.ts  (3,387 B)
+[dir] src/app/api/import-export/export/
+      src/app/api/import-export/export/route.ts  (2,728 B)
+[dir] src/app/api/import-export/preview/
+      src/app/api/import-export/preview/route.ts  (6,211 B)
+[dir] src/app/api/import-export/template/
+      src/app/api/import-export/template/route.ts  (1,233 B)
+[dir] src/app/api/inspections/
+      src/app/api/inspections/route.ts  (1,825 B)
+[dir] src/app/api/metro-inspections/
+      src/app/api/metro-inspections/route.ts  (5,049 B)
+[dir] src/app/api/metro-inspections/[id]/
+      src/app/api/metro-inspections/[id]/route.ts  (5,793 B)
+[dir] src/app/api/metro-inspections/[id]/actions/
+      src/app/api/metro-inspections/[id]/actions/route.ts  (9,177 B)
+[dir] src/app/api/metro-inspections/[id]/pdf/
+      src/app/api/metro-inspections/[id]/pdf/route.ts  (3,804 B)
+[dir] src/app/api/metro-inspections/[id]/photos/
+      src/app/api/metro-inspections/[id]/photos/route.ts  (8,045 B)
+[dir] src/app/api/metro-inspections/[id]/photos/[photoId]/
+      src/app/api/metro-inspections/[id]/photos/[photoId]/route.ts  (2,701 B)
+[dir] src/app/api/metro-inspections/[id]/photos/[photoId]/raw/
+      src/app/api/metro-inspections/[id]/photos/[photoId]/raw/route.ts  (2,193 B)
+[dir] src/app/api/pipe-standards/
+      src/app/api/pipe-standards/route.ts  (4,877 B)
+[dir] src/app/api/pipe-standards/[id]/
+      src/app/api/pipe-standards/[id]/route.ts  (5,100 B)
+[dir] src/app/api/pipeline-inspections/
+      src/app/api/pipeline-inspections/route.ts  (39,382 B)
+[dir] src/app/api/pipeline-inspections/[id]/
+      src/app/api/pipeline-inspections/[id]/route.ts  (64,013 B)
+[dir] src/app/api/pipeline-inspections/[id]/approve/
+      src/app/api/pipeline-inspections/[id]/approve/route.ts  (12,909 B)
+[dir] src/app/api/pipeline-inspections/[id]/certificates/
+      src/app/api/pipeline-inspections/[id]/certificates/route.ts  (5,944 B)
+[dir] src/app/api/pipeline-inspections/[id]/certificates/[certId]/
+      src/app/api/pipeline-inspections/[id]/certificates/[certId]/route.ts  (6,524 B)
+[dir] src/app/api/pipeline-inspections/[id]/certificates/[certId]/raw/
+      src/app/api/pipeline-inspections/[id]/certificates/[certId]/raw/route.ts  (1,560 B)
+[dir] src/app/api/pipeline-inspections/[id]/dpt-observations/
+      src/app/api/pipeline-inspections/[id]/dpt-observations/route.ts  (4,409 B)
+[dir] src/app/api/pipeline-inspections/[id]/dpt-observations/[oid]/
+      src/app/api/pipeline-inspections/[id]/dpt-observations/[oid]/route.ts  (5,543 B)
+[dir] src/app/api/pipeline-inspections/[id]/drawings/
+      src/app/api/pipeline-inspections/[id]/drawings/route.ts  (12,570 B)
+[dir] src/app/api/pipeline-inspections/[id]/measurements/
+      src/app/api/pipeline-inspections/[id]/measurements/route.ts  (9,184 B)
+[dir] src/app/api/pipeline-inspections/[id]/measurements/[mid]/
+      src/app/api/pipeline-inspections/[id]/measurements/[mid]/route.ts  (9,642 B)
+[dir] src/app/api/pipeline-inspections/[id]/override/
+      src/app/api/pipeline-inspections/[id]/override/route.ts  (1,883 B)
+[dir] src/app/api/pipeline-inspections/[id]/pdf/
+      src/app/api/pipeline-inspections/[id]/pdf/route.ts  (17,186 B)
+[dir] src/app/api/pipeline-inspections/[id]/photos/
+      src/app/api/pipeline-inspections/[id]/photos/route.ts  (7,624 B)
+[dir] src/app/api/pipeline-inspections/[id]/photos/[photoId]/
+      src/app/api/pipeline-inspections/[id]/photos/[photoId]/route.ts  (3,084 B)
+[dir] src/app/api/pipeline-inspections/[id]/photos/[photoId]/raw/
+      src/app/api/pipeline-inspections/[id]/photos/[photoId]/raw/route.ts  (2,567 B)
+[dir] src/app/api/pipeline-inspections/[id]/primary-photo/
+      src/app/api/pipeline-inspections/[id]/primary-photo/route.ts  (8,995 B)
+[dir] src/app/api/pipeline-inspections/[id]/return/
+      src/app/api/pipeline-inspections/[id]/return/route.ts  (2,505 B)
+[dir] src/app/api/pipeline-inspections/[id]/revise/
+      src/app/api/pipeline-inspections/[id]/revise/route.ts  (4,149 B)
+[dir] src/app/api/pipeline-inspections/[id]/revisions/[rid]/pdf/
+      src/app/api/pipeline-inspections/[id]/revisions/[rid]/pdf/route.ts  (3,955 B)
+[dir] src/app/api/pipeline-inspections/[id]/submit/
+      src/app/api/pipeline-inspections/[id]/submit/route.ts  (6,415 B)
+[dir] src/app/api/pipeline-inspections/[id]/tank-rla-image/
+      src/app/api/pipeline-inspections/[id]/tank-rla-image/route.ts  (9,088 B)
+[dir] src/app/api/pipeline-inspections/[id]/thickness-tables/[tableId]/
+      src/app/api/pipeline-inspections/[id]/thickness-tables/[tableId]/route.ts  (3,809 B)
+[dir] src/app/api/pipeline-inspections/[id]/vessel-thickness/
+      src/app/api/pipeline-inspections/[id]/vessel-thickness/route.ts  (5,020 B)
+[dir] src/app/api/pipeline-inspections/[id]/vessel-thickness/[rowId]/
+      src/app/api/pipeline-inspections/[id]/vessel-thickness/[rowId]/route.ts  (3,963 B)
+[dir] src/app/api/pipeline-inspections/[id]/visual-observations/
+      src/app/api/pipeline-inspections/[id]/visual-observations/route.ts  (4,441 B)
+[dir] src/app/api/pipeline-inspections/[id]/visual-observations/[oid]/
+      src/app/api/pipeline-inspections/[id]/visual-observations/[oid]/route.ts  (5,067 B)
+[dir] src/app/api/pipeline-inspections/[id]/word/
+      src/app/api/pipeline-inspections/[id]/word/route.ts  (2,390 B)
+[dir] src/app/api/plants/
+      src/app/api/plants/route.ts  (2,077 B)
+[dir] src/app/api/plants/[id]/
+      src/app/api/plants/[id]/route.ts  (2,273 B)
+[dir] src/app/api/providers/
+      src/app/api/providers/route.ts  (5,084 B)
+[dir] src/app/api/providers/[id]/
+      src/app/api/providers/[id]/route.ts  (7,657 B)
+[dir] src/app/api/providers/[id]/logo/
+      src/app/api/providers/[id]/logo/route.ts  (1,384 B)
+[dir] src/app/api/report-suggestions/
+      src/app/api/report-suggestions/route.ts  (6,488 B)
+[dir] src/app/api/rfet/
+      src/app/api/rfet/route.ts  (4,503 B)
+[dir] src/app/api/rfet/[id]/
+      src/app/api/rfet/[id]/route.ts  (5,697 B)
+[dir] src/app/api/rfet/[id]/actions/
+      src/app/api/rfet/[id]/actions/route.ts  (667 B)
+[dir] src/app/api/rfet/[id]/pdf/
+      src/app/api/rfet/[id]/pdf/route.ts  (3,919 B)
+[dir] src/app/api/rfet/[id]/photos/
+      src/app/api/rfet/[id]/photos/route.ts  (11,943 B)
+[dir] src/app/api/rfet/[id]/photos/[photoId]/
+      src/app/api/rfet/[id]/photos/[photoId]/route.ts  (3,237 B)
+[dir] src/app/api/rfet/[id]/word/
+      src/app/api/rfet/[id]/word/route.ts  (2,340 B)
+[dir] src/app/api/rla/
+      src/app/api/rla/route.ts  (4,723 B)
+[dir] src/app/api/rla/[id]/
+      src/app/api/rla/[id]/route.ts  (5,307 B)
+[dir] src/app/api/rla/[id]/actions/
+      src/app/api/rla/[id]/actions/route.ts  (772 B)
+[dir] src/app/api/rla/[id]/pdf/
+      src/app/api/rla/[id]/pdf/route.ts  (3,916 B)
+[dir] src/app/api/rla/[id]/upload/
+      src/app/api/rla/[id]/upload/route.ts  (13,787 B)
+[dir] src/app/api/rla/[id]/word/
+      src/app/api/rla/[id]/word/route.ts  (2,332 B)
+[dir] src/app/api/rla/logos/[file]/
+      src/app/api/rla/logos/[file]/route.ts  (2,008 B)
+[dir] src/app/api/settings/service-logo/
+      src/app/api/settings/service-logo/route.ts  (4,170 B)
+[dir] src/app/api/tank-rla/
+      src/app/api/tank-rla/route.ts  (5,272 B)
+[dir] src/app/api/tank-rla/[id]/
+      src/app/api/tank-rla/[id]/route.ts  (5,706 B)
+[dir] src/app/api/tank-rla/[id]/actions/
+      src/app/api/tank-rla/[id]/actions/route.ts  (645 B)
+[dir] src/app/api/tank-rla/[id]/pdf/
+      src/app/api/tank-rla/[id]/pdf/route.ts  (3,563 B)
+[dir] src/app/api/tank-rla/[id]/upload/
+      src/app/api/tank-rla/[id]/upload/route.ts  (11,836 B)
+[dir] src/app/api/users/
+      src/app/api/users/route.ts  (3,368 B)
+[dir] src/app/api/users/[id]/
+      src/app/api/users/[id]/route.ts  (6,251 B)
+[dir] src/app/api/ut-gov/
+      src/app/api/ut-gov/route.ts  (4,986 B)
+[dir] src/app/api/ut-gov/[id]/
+      src/app/api/ut-gov/[id]/route.ts  (5,656 B)
+[dir] src/app/api/ut-gov/[id]/actions/
+      src/app/api/ut-gov/[id]/actions/route.ts  (6,889 B)
+[dir] src/app/api/ut-gov/[id]/pdf/
+      src/app/api/ut-gov/[id]/pdf/route.ts  (3,348 B)
+[dir] src/app/api/ut-gov/[id]/photos/
+      src/app/api/ut-gov/[id]/photos/route.ts  (8,393 B)
+[dir] src/app/api/ut-gov/[id]/photos/[photoId]/
+      src/app/api/ut-gov/[id]/photos/[photoId]/route.ts  (3,129 B)
+[dir] src/app/api/ut-gov/[id]/word/
+      src/app/api/ut-gov/[id]/word/route.ts  (2,348 B)
+[dir] src/app/api/vbt/
+      src/app/api/vbt/route.ts  (4,526 B)
+[dir] src/app/api/vbt/[id]/
+      src/app/api/vbt/[id]/route.ts  (5,544 B)
+[dir] src/app/api/vbt/[id]/actions/
+      src/app/api/vbt/[id]/actions/route.ts  (657 B)
+[dir] src/app/api/vbt/[id]/pdf/
+      src/app/api/vbt/[id]/pdf/route.ts  (3,910 B)
+[dir] src/app/api/vbt/[id]/photos/
+      src/app/api/vbt/[id]/photos/route.ts  (9,354 B)
+[dir] src/app/api/vbt/[id]/photos/[photoId]/
+      src/app/api/vbt/[id]/photos/[photoId]/route.ts  (3,128 B)
+[dir] src/app/api/vbt/[id]/word/
+      src/app/api/vbt/[id]/word/route.ts  (2,332 B)
+[dir] src/assets/
+      src/assets/report-footer-band.png  (65,852 B)
+      src/assets/report-footer.png  (108,082 B)
+[dir] src/assets/ut-gov/
+      src/assets/ut-gov/thinkgas-logo.png  (13,968 B)
+      src/assets/ut-gov/tuvindia-logo.png  (25,719 B)
+      src/assets/ut-gov/tuvnord-footer.png  (16,287 B)
+[dir] src/components/
+      src/components/auth-image.tsx  (3,210 B)
+      src/components/autosave-status.tsx  (2,312 B)
+      src/components/login-screen.tsx  (8,508 B)
+      src/components/rich-text.tsx  (45,326 B)
+      src/components/step-indicator.tsx  (1,943 B)
+[dir] src/components/layout/
+      src/components/layout/sidebar.tsx  (17,937 B)
+[dir] src/components/ui/
+      src/components/ui/accordion.tsx  (2,053 B)
+      src/components/ui/alert-dialog.tsx  (3,864 B)
+      src/components/ui/alert.tsx  (1,614 B)
+      src/components/ui/aspect-ratio.tsx  (280 B)
+      src/components/ui/avatar.tsx  (1,097 B)
+      src/components/ui/badge.tsx  (1,631 B)
+      src/components/ui/breadcrumb.tsx  (2,357 B)
+      src/components/ui/button.tsx  (2,123 B)
+      src/components/ui/calendar.tsx  (7,660 B)
+      src/components/ui/card.tsx  (1,989 B)
+      src/components/ui/carousel.tsx  (5,556 B)
+      src/components/ui/chart.tsx  (9,781 B)
+      src/components/ui/checkbox.tsx  (1,226 B)
+      src/components/ui/collapsible.tsx  (800 B)
+      src/components/ui/command.tsx  (4,818 B)
+      src/components/ui/context-menu.tsx  (8,222 B)
+      src/components/ui/dialog.tsx  (3,982 B)
+      src/components/ui/download-pdf-button.tsx  (1,575 B)
+      src/components/ui/drawer.tsx  (4,255 B)
+      src/components/ui/dropdown-menu.tsx  (8,284 B)
+      src/components/ui/form.tsx  (3,759 B)
+      src/components/ui/hover-card.tsx  (1,532 B)
+      src/components/ui/input-otp.tsx  (2,254 B)
+      src/components/ui/input.tsx  (967 B)
+      src/components/ui/label.tsx  (611 B)
+      src/components/ui/menubar.tsx  (8,394 B)
+      src/components/ui/navigation-menu.tsx  (6,664 B)
+      src/components/ui/pagination.tsx  (2,712 B)
+      src/components/ui/popover.tsx  (1,635 B)
+      src/components/ui/progress.tsx  (740 B)
+      src/components/ui/radio-group.tsx  (1,466 B)
+      src/components/ui/report-detail-header.tsx  (5,241 B)
+      src/components/ui/resizable.tsx  (2,028 B)
+      src/components/ui/scroll-area.tsx  (1,645 B)
+      src/components/ui/select.tsx  (6,651 B)
+      src/components/ui/separator.tsx  (699 B)
+      src/components/ui/sheet.tsx  (4,090 B)
+      src/components/ui/sidebar.tsx  (21,633 B)
+      src/components/ui/skeleton.tsx  (276 B)
+      src/components/ui/slider.tsx  (2,001 B)
+      src/components/ui/sonner.tsx  (564 B)
+      src/components/ui/suggest-input.tsx  (6,413 B)
+      src/components/ui/switch.tsx  (1,177 B)
+      src/components/ui/table.tsx  (2,448 B)
+      src/components/ui/tabs.tsx  (1,969 B)
+      src/components/ui/textarea.tsx  (759 B)
+      src/components/ui/toast.tsx  (4,829 B)
+      src/components/ui/toaster.tsx  (785 B)
+      src/components/ui/toggle-group.tsx  (1,925 B)
+      src/components/ui/toggle.tsx  (1,570 B)
+      src/components/ui/tooltip.tsx  (1,891 B)
+[dir] src/components/views/
+      src/components/views/admin-dashboard-view.tsx  (25,656 B)
+      src/components/views/audit-log-view.tsx  (5,645 B)
+      src/components/views/borescope-report-detail-view.tsx  (8,981 B)
+      src/components/views/borescope-report-form-view.tsx  (69,959 B)
+      src/components/views/clients-view.tsx  (31,519 B)
+      src/components/views/companies-view.tsx  (1,258 B)
+      src/components/views/company-reports-section.tsx  (19,554 B)
+      src/components/views/dashboard-view.tsx  (9,527 B)
+      src/components/views/drawings-view.tsx  (29,382 B)
+      src/components/views/ect-report-detail-view.tsx  (8,878 B)
+      src/components/views/ect-report-form-view.tsx  (138,792 B)
+      src/components/views/employee-dashboard-view.tsx  (21,038 B)
+      src/components/views/employees-view.tsx  (23,952 B)
+      src/components/views/equipment-detail-view.tsx  (29,777 B)
+      src/components/views/equipment-form-view.tsx  (23,810 B)
+      src/components/views/equipment-list-view.tsx  (19,027 B)
+      src/components/views/hardness-report-detail-view.tsx  (8,937 B)
+      src/components/views/hardness-report-form-view.tsx  (83,175 B)
+      src/components/views/hosescope-report-detail-view.tsx  (7,457 B)
+      src/components/views/hosescope-report-form-view.tsx  (60,001 B)
+      src/components/views/import-view.tsx  (15,159 B)
+      src/components/views/inspections-view.tsx  (7,832 B)
+      src/components/views/metro-report-detail-view.tsx  (10,256 B)
+      src/components/views/metro-report-form-ui.tsx  (32,417 B)
+      src/components/views/metro-report-form-view.tsx  (93,019 B)
+      src/components/views/pdf-page-preview.tsx  (23,613 B)
+      src/components/views/pipe-standards-view.tsx  (20,246 B)
+      src/components/views/pipeline-report-detail-view.tsx  (39,651 B)
+      src/components/views/pipeline-report-form-view.tsx  (978,078 B)
+      src/components/views/pipeline-report-type-selector-view.tsx  (39,603 B)
+      src/components/views/pipeline-reports-list-view.tsx  (54,751 B)
+      src/components/views/report-history-view.tsx  (20,825 B)
+      src/components/views/report-user-columns.tsx  (4,962 B)
+      src/components/views/rfet-report-detail-view.tsx  (8,894 B)
+      src/components/views/rfet-report-form-view.tsx  (142,262 B)
+      src/components/views/rla-nozzle-editor.tsx  (47,853 B)
+      src/components/views/rla-report-detail-view.tsx  (9,074 B)
+      src/components/views/rla-report-form-view.tsx  (150,225 B)
+      src/components/views/tank-rla-report-detail-view.tsx  (7,033 B)
+      src/components/views/ut-gov-report-detail-view.tsx  (8,921 B)
+      src/components/views/ut-gov-report-form-view.tsx  (118,826 B)
+      src/components/views/vbt-report-detail-view.tsx  (8,527 B)
+      src/components/views/vbt-report-form-view.tsx  (97,245 B)
+[dir] src/hooks/
+      src/hooks/use-autosave.ts  (8,854 B)
+      src/hooks/use-mobile.ts  (565 B)
+      src/hooks/use-toast.ts  (3,917 B)
+[dir] src/lib/
+      src/lib/api-client.ts  (4,486 B)
+      src/lib/audit.ts  (714 B)
+      src/lib/auth.ts  (10,688 B)
+      src/lib/borescope-form.ts  (13,678 B)
+      src/lib/borescope-layout.ts  (4,811 B)
+      src/lib/client-logo-mapping.ts  (10,705 B)
+      src/lib/date-format.ts  (2,005 B)
+      src/lib/db.ts  (5,920 B)
+      src/lib/dpt-units.ts  (1,818 B)
+      src/lib/ect-form.ts  (50,794 B)
+      src/lib/google-oauth.ts  (11,405 B)
+      src/lib/hardness-form.ts  (22,631 B)
+      src/lib/hardness-layout.ts  (6,848 B)
+      src/lib/hosescope-form.ts  (7,964 B)
+      src/lib/measurement-utils.ts  (3,435 B)
+      src/lib/metro-form.ts  (25,784 B)
+      src/lib/metro-photo-storage.ts  (810 B)
+      src/lib/metro-result-columns.ts  (2,608 B)
+      src/lib/password.ts  (2,142 B)
+      src/lib/pipe-schedule-tables.ts  (11,237 B)
+      src/lib/portable-fs.ts  (2,491 B)
+      src/lib/provider-logos.ts  (1,334 B)
+      src/lib/report-actions.ts  (8,340 B)
+      src/lib/report-brand.ts  (1,810 B)
+      src/lib/report-categories.ts  (2,939 B)
+      src/lib/report-frontpage.ts  (13,595 B)
+      src/lib/report-prefs.ts  (5,717 B)
+      src/lib/report-summary.ts  (9,544 B)
+      src/lib/reviewed-by.ts  (660 B)
+      src/lib/rfet-form.ts  (50,914 B)
+      src/lib/rla-calculations.ts  (39,987 B)
+      src/lib/rla-dish-calc.ts  (25,835 B)
+      src/lib/rla-form.ts  (52,067 B)
+      src/lib/rla-logos.ts  (1,982 B)
+      src/lib/rla-nozzle-calc.ts  (32,176 B)
+      src/lib/rla-shell-calc.ts  (21,800 B)
+      src/lib/storage-paths.ts  (3,938 B)
+      src/lib/store.ts  (26,268 B)
+      src/lib/tank-rla-calculations.ts  (17,553 B)
+      src/lib/tank-rla-data.ts  (63,841 B)
+      src/lib/tank-rla-form.ts  (51,455 B)
+      src/lib/thickness-tables.ts  (5,505 B)
+      src/lib/ut-gov-form.ts  (37,607 B)
+      src/lib/utils.ts  (166 B)
+      src/lib/vbt-form.ts  (10,876 B)
+      src/lib/vessel-ut-reference.ts  (22,462 B)
+      src/lib/vutm-rows.ts  (23,217 B)
+      src/lib/workspace-root.ts  (663 B)
+[dir] src/lib/domain/
+      src/lib/domain/equipment-catalog.ts  (8,870 B)
+      src/lib/domain/pipe-standards.ts  (15,386 B)
+      src/lib/domain/report-suggestion-fields.ts  (14,452 B)
+[dir] src/lib/pdf/
+      src/lib/pdf/borescope-report.ts  (44,954 B)
+      src/lib/pdf/ect-report.ts  (64,979 B)
+      src/lib/pdf/gen-worker.ts  (1,567 B)
+      src/lib/pdf/hardness-report.ts  (54,326 B)
+      src/lib/pdf/hosescope-report.ts  (28,597 B)
+      src/lib/pdf/metro-report.ts  (79,212 B)
+      src/lib/pdf/pipeline-report.ts  (548,338 B)
+      src/lib/pdf/rfet-report.ts  (66,360 B)
+      src/lib/pdf/rla-report.ts  (59,779 B)
+      src/lib/pdf/tank-rla-report.ts  (59,088 B)
+      src/lib/pdf/ut-gov-report.ts  (55,376 B)
+      src/lib/pdf/vbt-report.ts  (67,031 B)
+[dir] src/lib/word/
+      src/lib/word/borescope-report.ts  (38,850 B)
+      src/lib/word/docx-kit.ts  (18,574 B)
+      src/lib/word/ect-report.ts  (46,859 B)
+      src/lib/word/hardness-report.ts  (33,389 B)
+      src/lib/word/pipeline-report.ts  (224,606 B)
+      src/lib/word/rfet-report.ts  (48,482 B)
+      src/lib/word/rla-report.ts  (48,935 B)
+      src/lib/word/ut-gov-report.ts  (57,381 B)
+      src/lib/word/vbt-report.ts  (55,712 B)
+[dir] storage/certificates/
+      storage/certificates/76-EQUIPMENT-1797579718027.jpg  (3,397,729 B)
+      storage/certificates/76-PERSONNEL-1797579722458.jpeg  (161,846 B)
+      storage/certificates/76-PERSONNEL-1797579731397.pdf  (246,954 B)
+      storage/certificates/ATL_UTG_IAL_2026_063-EQUIPMENT-1797592356332.jpeg  (59,826 B)
+      storage/certificates/ATL_UTG_IAL_2026_063-PERSONNEL-1797592371998.jpeg  (170,000 B)
+      storage/certificates/TV-VESSEL-1795524063-PERSONNEL-1795524151776.png  (18,984 B)
+[dir] storage/drawings/
+      storage/drawings/76-DWG-1ded6f3e.png  (369,656 B)
+      storage/drawings/76-DWG-345b69bb.png  (67,492 B)
+      storage/drawings/ATL_UTG_IAL_2026_063-DWG-1f9f596d.jpeg  (114,556 B)
+      storage/drawings/ATL_UTG_IAL_2026_063-DWG-53d703d8.jpeg  (123,241 B)
+      storage/drawings/ATL_UTG_IAL_2026_063-DWG-bfdf481a.jpg  (1,277,444 B)
+      storage/drawings/ATL_UTG_IAL_2026_064-DWG-cd287dd6.jpeg  (83,578 B)
+      storage/drawings/ATL_UTG_IAL_2026_064-DWG-e3f334a3.jpeg  (53,108 B)
+      storage/drawings/VUTM-TEST-E39A-DWG-67e9393f.png  (4,755 B)
+[dir] storage/logos/
+      storage/logos/client_cmvw1leod003vq29lm7owu5na.jpeg  (3,835 B)
+      storage/logos/client_cmvw1leok0044q29lkea4torn.jpeg  (13,700 B)
+      storage/logos/client_cmvw1leol0047q29l8qn6503r.jpeg  (5,784 B)
+      storage/logos/client_cmwzzcmxz007osdwwcp8c8xdi.png  (19,674 B)
+      storage/logos/rla-client-tuv-india.png  (43,989 B)
+      storage/logos/rla-company-tq-cert.png  (33,104 B)
+      storage/logos/service-company.png  (4,889 B)
+[dir] storage/logos/clients/
+      storage/logos/clients/Aarti Industries Ltd.png  (26,381 B)
+      storage/logos/clients/Abdullah I. Altamimi industrial services Co.jpeg  (4,267 B)
+      storage/logos/clients/Advanced Inspection Services.png  (31,804 B)
+      storage/logos/clients/Arun Tech.jpg  (12,536 B)
+      storage/logos/clients/Atul Ltd.png  (73,599 B)
+      storage/logos/clients/Bharat Petroleum Corporation Ltd.png  (50,994 B)
+      storage/logos/clients/Blue Star Limited.png  (2,468 B)
+      storage/logos/clients/Chemplast Sanmar Limited.png  (7,795 B)
+      storage/logos/clients/Chennai Petroleum Corporation Limited.png  (27,151 B)
+      storage/logos/clients/Chidambaram Shipcare Private Limited.jpg  (83,230 B)
+      storage/logos/clients/Citadel Engineering Company.png  (114,670 B)
+      storage/logos/clients/Coromandel International Limited.jpeg  (3,248 B)
+      storage/logos/clients/Coromandel International Limited.png  (19,674 B)
+      storage/logos/clients/Dow Chemicals International Limited.webp  (11,600 B)
+      storage/logos/clients/Global Analytical Services.jpeg  (23,487 B)
+      storage/logos/clients/Grasim Industries Limited.png  (2,986 B)
+      storage/logos/clients/Green Flame Pvt Ltd.jpeg  (7,664 B)
+      storage/logos/clients/Hindustan Oil Exploration Company Limited.png  (18,568 B)
+      storage/logos/clients/Hindustan Zinc Ltd.webp  (27,810 B)
+      storage/logos/clients/IEQS.jpeg  (2,250 B)
+      storage/logos/clients/ITD Cementation India Limited.png  (16,231 B)
+      storage/logos/clients/Indczech Engineering Pvt.Ltd.jpeg  (4,208 B)
+      storage/logos/clients/Indian Additives Limited.jpeg  (4,361 B)
+      storage/logos/clients/Indian Oil Corporation Limited.png  (51,513 B)
+      storage/logos/clients/JK Tyre & Industries Ltd.png  (12,962 B)
+      storage/logos/clients/Jordan India Fertilizer Company L.L.C.jpeg  (4,390 B)
+      storage/logos/clients/K.C. Surendran.jpeg  (3,368 B)
+      storage/logos/clients/KIRAN GLOBAL CHEMS LTD.jpeg  (28,126 B)
+      storage/logos/clients/Kamachi Industries Limited.jpeg  (5,804 B)
+      storage/logos/clients/Kothari Petrochemicals Limited.png  (85,865 B)
+      storage/logos/clients/L&T GeoStructure Private Limited.png  (27,305 B)
+      storage/logos/clients/Larsen & Toubro constructions.png  (27,305 B)
+      storage/logos/clients/Laxmi Organic Industries Ltd.jpg  (9,335 B)
+      storage/logos/clients/Madras Fertilizers Limited.avif  (10,977 B)
+      storage/logos/clients/Malladi Drugs & Pharmaceuticals Ltd.avif  (37,490 B)
+      storage/logos/clients/Mogli Labs India Pvt Ltd.png  (15,932 B)
+      storage/logos/clients/PCBL.png  (10,844 B)
+      storage/logos/clients/Pidilite Industries Limited.webp  (37,884 B)
+      storage/logos/clients/Prou India Engineering Pvt Ltd.jpeg  (5,910 B)
+      storage/logos/clients/Raftaar Terminals Pvt Ltd.png  (27,498 B)
+      storage/logos/clients/Raftaar Terminals Pvt. Ltd.jpeg  (6,404 B)
+      storage/logos/clients/Raj Petro Specialities Private Limited.png  (2,366,511 B)
+      storage/logos/clients/Sunfix chemicals.jpeg  (9,573 B)
+      storage/logos/clients/Supreme Petrochem Ltd.png  (25,826 B)
+      storage/logos/clients/TQ Cert Services Private Limited.png  (9,739 B)
+      storage/logos/clients/TUV India Pvt Ltd.jpeg  (10,197 B)
+      storage/logos/clients/Tamilnadu Petroproducts Limited.png  (3,877 B)
+      storage/logos/clients/Tata Chemicals Limited.png  (35,330 B)
+      storage/logos/clients/Tata Projects Limited.png  (35,330 B)
+      storage/logos/clients/Thirumalai Chemicals Ltd.png  (4,155 B)
+      storage/logos/clients/Thirumalai Chemicals.png  (6,054 B)
+      storage/logos/clients/URC Construction Pvt Ltd.svg  (349,667 B)
+      storage/logos/clients/Ultramarine & Pigments Ltd.png  (9,104 B)
+      storage/logos/clients/Ultramarine Specialty Chemicals Limited.png  (9,104 B)
+      storage/logos/clients/V-Gazolution.jpeg  (6,907 B)
+      storage/logos/clients/Vaaman Engineers India Limited.jpeg  (30,403 B)
+      storage/logos/clients/Valspar (India) Coatings Corporation Private Limited.png  (14,054 B)
+      storage/logos/clients/Vedanta Aluminium Metal Limited.png  (1,518,207 B)
+[dir] storage/logos/providers/
+      storage/logos/providers/provider_2026-12-18T08-09-54-462.png  (1,957 B)
+      storage/logos/providers/provider_2026-12-18T08-10-10-847.png  (1,957 B)
+      storage/logos/providers/provider_2026-12-18T08-10-25-613.png  (1,957 B)
+      storage/logos/providers/provider_2026-12-18T08-10-45-877.png  (1,957 B)
+[dir] storage/pdfs/
+      storage/pdfs/vbt_VBT_004_1797324277490.pdf  (107,738 B)
+[dir] storage/photos/
+      storage/photos/0012_primary_2026-12-22T05-06-53-406Z_jb276p.png  (545,687 B)
+      storage/photos/001_2026-12-18T11-15-29-688Z_vazvr0.jpeg  (254,009 B)
+      storage/photos/001_2026-12-18T11-16-26-430Z_qkw5l2.jpeg  (253,087 B)
+      storage/photos/001_2026-12-18T11-17-03-736Z_mb6f8u.jpeg  (271,512 B)
+      storage/photos/001_2026-12-18T11-17-16-584Z_ly5tr2.jpeg  (144,253 B)
+      storage/photos/001_2026-12-18T11-17-28-208Z_748dkw.jpeg  (272,072 B)
+      storage/photos/001_2026-12-18T11-17-47-050Z_5yc7t5.jpeg  (244,986 B)
+      storage/photos/001_2026-12-18T11-18-04-109Z_u5fnde.jpeg  (286,498 B)
+      storage/photos/001_primary_2026-12-18T09-45-50-929Z_qxw7l9.jpeg  (209,329 B)
+      storage/photos/001_primary_2026-12-18T09-49-32-641Z_nml63q.jpeg  (256,963 B)
+      storage/photos/3_primary_2026-12-18T10-09-01-519Z_32golt.png  (856,286 B)
+      storage/photos/768_2026-12-21T17-47-30-499Z_6m1a2r.png  (1,289,662 B)
+      storage/photos/768_2026-12-21T17-47-33-498Z_4us872.png  (887,983 B)
+      storage/photos/768_2026-12-21T17-47-34-490Z_6vu2wz.png  (265,528 B)
+      storage/photos/768_2026-12-21T17-47-35-889Z_6b6c49.png  (259,003 B)
+      storage/photos/768_2026-12-21T17-47-39-834Z_cgo4hj.png  (1,868,377 B)
+      storage/photos/768_2026-12-21T17-47-47-020Z_49g76n.png  (2,393,492 B)
+      storage/photos/768_2026-12-21T17-47-52-306Z_g0xajt.png  (1,131,036 B)
+      storage/photos/76_primary_2026-12-18T07-24-49-581Z_771bjn.png  (67,492 B)
+      storage/photos/76_primary_2026-12-18T10-19-24-947Z_3nanq3.png  (238,686 B)
+      storage/photos/8_primary_2026-12-18T10-07-04-238Z_ghi3ys.png  (887,983 B)
+      storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-003Z_muq3mh.jpeg  (18,012 B)
+      storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-237Z_kkuam1.jpeg  (30,680 B)
+      storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-542Z_dt9h1a.jpeg  (29,219 B)
+      storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-724Z_tbyq99.jpeg  (18,143 B)
+      storage/photos/ATL_UTG_IAL_2026_063_2026-12-18T10-44-55-861Z_1ivudc.jpeg  (30,702 B)
+      storage/photos/ATL_UTG_IAL_2026_063_primary_2026-12-18T10-20-51-510Z_p8te47.png  (545,687 B)
+      storage/photos/ATL_UTG_IAL_2026_063_primary_2026-12-18T10-21-07-479Z_19ley6.jpeg  (51,215 B)
+      storage/photos/ATL_UTG_IAL_2026_064_primary_2026-12-18T11-30-51-363Z_smv5uz.jpeg  (70,018 B)
+      storage/photos/E2E-ECT-IMG-1797582060_REFERENCE_2026-12-18T08-21-09-433Z_xjeuep.png  (2,334 B)
+      storage/photos/E2E-ECT-IMG-1797582103_REFERENCE_2026-12-18T08-21-48-293Z_5hhnfo.png  (2,334 B)
+      storage/photos/E2E-RFET-IMG-1797582060_REFERENCE_2026-12-18T08-21-03-244Z_8lqj75.png  (2,334 B)
+      storage/photos/E2E-RFET-IMG-1797582103_REFERENCE_2026-12-18T08-21-44-854Z_mhwydd.png  (2,334 B)
+      storage/photos/ECT_001_CERT_ECT_INSTRUMENT_2026-12-18T11-10-51-090Z_zwrhit.png  (545,687 B)
+      storage/photos/ECT_001_CERT_ECT_INSTRUMENT_2026-12-18T11-10-57-142Z_2ar99q.png  (3,397,415 B)
+      storage/photos/ECT_001_PRIMARY_2026-12-18T11-09-15-269Z_w6iz8x.png  (545,687 B)
+      storage/photos/ECT_001_SIGN_PREPARED_2026-12-18T11-15-48-228Z_7m6n5h.png  (545,687 B)
+      storage/photos/MPT-VERIFY-PIPELINE_MPT-1795513986_2026-11-24T09-53-07-217Z_2q0ycb.png  (4,180 B)
+      storage/photos/RLE-IMG-1797581352_2026-12-18T08-09-20-879Z_pl4qal.png  (2,245 B)
+      storage/photos/RLE-IMG-1797581394_2026-12-18T08-10-00-670Z_vlqyon.png  (2,245 B)
+      storage/photos/RLE-IMG-1797581425_2026-12-18T08-10-31-610Z_sju1ql.png  (2,245 B)
+      storage/photos/RLE-IMG-1797581445_2026-12-18T08-10-51-335Z_6lczre.png  (2,245 B)
+      storage/photos/TANK-RLA-TEST-TOXD9_2026-12-21T18-32-22-425Z_w9ml8i.jpg  (1,930 B)
+      storage/photos/TANK-RLA-TEST-TOXD9_2026-12-21T18-32-33-354Z_6pwrz6.jpg  (10,271 B)
+      storage/photos/TANK-RLA-TEST-TOXD9_2026-12-21T18-32-33-372Z_2yl1z0.jpg  (10,152 B)
+      storage/photos/TANK-RLA-TEST-TOXD9_2026-12-21T18-32-33-388Z_qcpf92.jpg  (10,045 B)
+      storage/photos/TANK-RLA-TEST-TOXD9_primary_2026-12-21T18-35-24-642Z_z12flo.jpg  (19,939 B)
+      storage/photos/TANK-RLA-V2-TEST_2026-12-21T16-37-59-276Z_qjlo74.png  (2,865 B)
+      storage/photos/VES_012_2026-12-16T10-43-29-321Z_ixn7br.jpg  (132,089 B)
+      storage/photos/metro_002_2026-12-18T09-53-17-868Z_98fht6.png  (121,636 B)
+      storage/photos/metro_002_2026-12-18T09-53-17-868Z_98fht6.png.thumb.jpg  (7,535 B)
+      storage/photos/metro_002_2026-12-18T09-54-08-808Z_dvjtqy.jpg  (426,218 B)
+      storage/photos/metro_002_2026-12-18T09-54-08-808Z_dvjtqy.jpg.thumb.jpg  (19,043 B)
+      storage/photos/metro_002_2026-12-18T09-54-08-911Z_a2twq3.jpg  (426,218 B)
+      storage/photos/metro_002_2026-12-18T09-54-08-911Z_a2twq3.jpg.thumb.jpg  (19,043 B)
+      storage/photos/metro_002_2026-12-18T09-54-09-117Z_a27k4n.png  (121,636 B)
+      storage/photos/metro_002_2026-12-18T09-54-09-117Z_a27k4n.png.thumb.jpg  (7,535 B)
+      storage/photos/metro_002_2026-12-18T09-54-09-166Z_0fd89k.jpeg  (94,167 B)
+      storage/photos/metro_002_2026-12-18T09-54-09-166Z_0fd89k.jpeg.thumb.jpg  (7,696 B)
+      storage/photos/metro_002_2026-12-18T09-54-09-604Z_h79knb.png  (3,242 B)
+      storage/photos/metro_002_2026-12-18T09-54-09-604Z_h79knb.png.thumb.jpg  (2,281 B)
+[dir] storage/tank-rla/
+      storage/tank-rla/23_main_2026-12-17T06-26-12-254.png  (176,078 B)
+      storage/tank-rla/2534_drawing_2026-12-17T08-03-30-128.png  (3,397,415 B)
+      storage/tank-rla/2534_main_2026-12-17T07-56-41-331.png  (545,687 B)
+      storage/tank-rla/76_trla-signature_2026-12-18T07-30-17-599.jpg  (2,884 B)
+      storage/tank-rla/76_trla-stamp_2026-12-18T07-30-14-457.jpg  (47,338 B)
+      storage/tank-rla/TRLA_2026_QA-57E3_drawing_2026-12-16T06-43-00-716.jpg  (9,183 B)
+      storage/tank-rla/TRLA_2026_QA-57E3_main_2026-12-16T06-43-00-683.jpg  (8,901 B)
+      storage/tank-rla/TRLA_2026_QA-57E3_photo_2026-12-16T06-43-00-744.jpg  (5,633 B)
+      storage/tank-rla/TRLA_2026_QA-57E3_photo_2026-12-16T06-43-00-767.jpg  (6,150 B)
+      storage/tank-rla/TRLA_2026_QA-711B_drawing_2026-12-16T06-42-44-441.jpg  (9,183 B)
+      storage/tank-rla/TRLA_2026_QA-711B_main_2026-12-16T06-42-44-375.jpg  (8,901 B)
+      storage/tank-rla/TRLA_2026_QA-711B_photo_2026-12-16T06-42-44-469.jpg  (5,633 B)
+      storage/tank-rla/TRLA_2026_QA-711B_photo_2026-12-16T06-42-44-494.jpg  (6,150 B)
+[dir] tests/
+      tests/database-runtime-build.sh  (2,191 B)
+      tests/python-runtime-build.sh  (1,843 B)
+      tests/python-runtime-container.sh  (837 B)
+[dir] upload/
+      upload/01 - ETP Project _09 May _2025.doc  (1,601,024 B)
+      upload/025. ST -01_MPT Report_13 Mar 2026_compressed.xlsx  (78,550 B)
+      upload/1128_UT Weld Scan Report.xlsx  (92,554 B)
+      upload/124-C 702 Condenser_Borescope Inspection Report_Dec'2026.doc  (51,293,696 B)
+      upload/Aarti Industries Ltd.png  (26,381 B)
+      upload/Arun Tech.jpeg  (11,948 B)
+      upload/Atul Ltd.svg  (4,350 B)
+      upload/Bharat Petroleum Corporation Ltd.png  (50,994 B)
+      upload/Blue Star Limited.png  (2,468 B)
+      upload/Chemplast Sanmar Limited.png  (7,795 B)
+      upload/Citadel Engineering Company.png  (114,670 B)
+      upload/Coromandel International Limited.png  (4,854 B)
+      upload/Coromandel.jpeg  (3,248 B)
+      upload/Dow Chemicals International Limited.webp  (11,600 B)
+      upload/Global Analytical Services.jpeg  (23,487 B)
+      upload/Grasim Industries .jpeg  (4,578 B)
+      upload/Grasim Industries Limited.png  (2,986 B)
+      upload/Laxmi Organic Industries (final).jpeg  (5,784 B)
+      upload/Laxmi Organic Industries Ltd.jpg  (9,335 B)
+      upload/Madras Fertilizers Limited.jpeg  (13,700 B)
+      upload/Raftaar Terminals Pvt. Ltd.jpeg  (6,404 B)
+      upload/Tamilnadu Petroproducts ltd.jpeg  (3,835 B)
+      upload/Tata Chemicals Limited.jpeg  (34,149 B)
+      upload/Tata Projects Limited.jpeg  (34,149 B)
+      upload/arun tech.png  (4,889 B)
